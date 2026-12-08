@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# Arduino / ESP32 build output
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Audio you generate locally (see README). These files are large and
+# often copyrighted, so they stay off the repo.
+*.mp3
+*.wav
+*.pcm
+*.flac
+*.ogg
+
+# Logs
+*.log
